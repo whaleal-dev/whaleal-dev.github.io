@@ -1,0 +1,13 @@
+# whaleal-docs —— docs.whaleal.com 根路径独立文档站
+# 本站内容与 www.whaleal.com 不重复；只引导搜索引擎抓取本站独有文档页。
+
+User-agent: *
+Disallow: /search
+Allow: /
+
+# 搜索引擎（含百度）必须放行：本站靠百度普通收录获取中文查询流量。
+User-agent: Baiduspider
+Disallow: /search
+Allow: /
+
+Sitemap: https://docs.whaleal.com/sitemap.xml
